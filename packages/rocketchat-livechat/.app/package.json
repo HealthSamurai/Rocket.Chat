@@ -25,7 +25,7 @@
     "bcrypt": "^2.0.1",
     "core-js": "^2.5.7",
     "jquery": "^3.3.1",
-    "meteor-node-stubs": "^0.3.3",
+    "meteor-node-stubs": "^1.2.24",
     "mime-db": "^1.34.0",
     "mime-type": "^3.0.5",
     "moment": "^2.22.2",
